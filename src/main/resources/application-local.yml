@@ -1,0 +1,23 @@
+# 本地环境配置文件
+# 只覆盖与默认配置不同的部分
+spring:
+  # 数据库配置 - 本地环境
+  datasource:
+    url: jdbc:mysql://xxxxxxxxxxxx:3306/springboot-init
+    username: root
+    password: xxxxxxxxxxx
+
+# MQTT配置 - 本地环境
+mqtt:
+  host: tcp://xxxxxxxxxx:1883
+  username: xxxxxxxx
+  password: xxxxxxxx
+
+# MinIO配置 - 本地环境
+minio:
+  endpoint: http://xxxxxxxxxxx:9000
+  accessKey: xxxxxxxx
+  secretKey: xxxxxxxxxxx
+  publicUrl: http://xxxxxx:9000
+
+aliApiKey: xxxxxxx

@@ -1,0 +1,4 @@
+${AnsiColor.BRIGHT_BLUE}
+Application name: ${sourceplan.name}
+Application Version: ${sourceplan.version}
+Spring Boot Version: ${spring-boot.version}
